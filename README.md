@@ -6,8 +6,9 @@ Trang này chỉ dùng để tải bản phát hành. **Mã nguồn không đư�
 
 Vào tab **Releases**, hoặc tải trực tiếp:
 
-- [personal.zip](https://github.com/thangdwdwhiu/tenpoint/releases/download/zip/personal.zip) — bản CUSTOMER Windows, **không kèm key**.
-  Giải nén, đặt `key.txt` được cấp vào cùng thư mục với `xuanova.exe`, rồi chạy.
+- [personal.rar](https://github.com/thangdwdwhiu/tenpoint/releases/download/zip/personal.rar) — bản CUSTOMER Windows, **không kèm key**.
+  Tải về, mở bằng **WinRAR**, giải nén, rồi đặt `key.txt` được cấp vào cùng thư mục với `xuanova.exe`.
+- [xuanova.rar](https://github.com/thangdwdwhiu/tenpoint/releases/download/zip/xuanova.rar) — bản nội bộ, **yêu cầu mật khẩu** do quản trị viên cấp.
 - [HUONG-DAN-SU-DUNG.txt](https://github.com/thangdwdwhiu/tenpoint/releases/download/zip/HUONG-DAN-SU-DUNG.txt) — hướng dẫn phím tắt và cài đặt.
 
 ## Hỗ trợ
